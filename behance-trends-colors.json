@@ -1,0 +1,15 @@
+{
+  "project": "Accessible AI Design Trends 2027 (Behance)",
+  "pairs": [
+    { "name": "Body text on paper", "text": "#141414", "background": "#f6f3ec" },
+    { "name": "Trend number (large)", "text": "#e2231a", "background": "#f6f3ec", "large": true },
+    { "name": "'Why now' label", "text": "#6b6b66", "background": "#f6f3ec" },
+    { "name": "Footer text", "text": "#8a8a84", "background": "#f6f3ec" },
+    { "name": "Handwritten note", "text": "#e2231a", "background": "#e9e4d8", "large": true },
+    { "name": "Button text", "text": "#ffffff", "background": "#e2231a" },
+    { "name": "Cover intro text", "text": "#cfcac0", "background": "#141414" },
+    { "name": "Cover footer", "text": "#8a8a84", "background": "#141414" },
+    { "name": "'Likely' chip", "text": "#141414", "background": "#fff1c2" },
+    { "name": "Link red on white", "text": "#c41b13", "background": "#ffffff" }
+  ]
+}
